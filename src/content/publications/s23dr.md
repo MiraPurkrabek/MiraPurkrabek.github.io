@@ -1,6 +1,5 @@
 ---
 title: 'S23DR 2026 Winning Solution'
-titleUrl: https://jskvrna.github.io/WireDiT/
 authors:
   - Jan Škvrna
   - Miroslav Purkrabek

@@ -8,7 +8,7 @@ role: Research Intern
 org: 'Qualcomm XR Labs · Amsterdam'
 featured: true
 featuredOrder: 1
-order: 0
+order: -1
 summary: >-
   An internal research project connecting 3D reconstruction, spatial reasoning and human body
   understanding, in the context of personal AI, smart glasses and on-device AI.
