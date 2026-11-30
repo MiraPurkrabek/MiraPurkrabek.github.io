@@ -37,6 +37,7 @@ const projects = defineCollection({
   schema: ({ image }) =>
     z.object({
       title: z.string(),
+      titleUrl: z.url().optional(),
       tagline: z.string().max(90),
       kind: z.enum(['research', 'applied', 'tool']),
       years: z.string(),
@@ -87,6 +88,7 @@ const publications = defineCollection({
   schema: ({ image }) =>
     z.object({
       title: z.string(),
+      titleUrl: z.url().optional(),
       authors: z.array(z.string()),
       venue: z.string(),
       venueLong: z.string(),

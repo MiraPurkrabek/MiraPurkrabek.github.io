@@ -32,7 +32,7 @@ const links = linkOrder.flatMap(([key, label]) => {
   const href = data.links?.[key];
   return href ? [{ href, label: data.type === 'challenge' && key === 'arxiv' ? 'arXiv report' : data.type === 'challenge' && key === 'project' ? 'Workshop' : data.type === 'challenge' && key === 'demo' ? 'Challenge' : label }] : [];
 });
-const primaryHref = links[0]?.href;
+const primaryHref = data.titleUrl ?? links[0]?.href;
 ---
 
 <article class="pub-item" id={publication.id}>

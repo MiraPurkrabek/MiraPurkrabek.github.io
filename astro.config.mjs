@@ -44,6 +44,7 @@ export default defineConfig({
       // The CV files are public top-level resources, but not Astro routes, so the sitemap needs
       // them added explicitly.
       customPages: [
+        'https://mirapurkrabek.github.io/human-scene-graph/',
         'https://mirapurkrabek.github.io/CV.pdf',
         'https://mirapurkrabek.github.io/CV_twopage.pdf',
       ],
