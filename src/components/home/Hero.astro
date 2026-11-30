@@ -89,11 +89,14 @@ import darkPortrait from '../../assets/img/SKV_square_centered_dark.png';
           <strong>Used by the Czech Police</strong>
           <span class="intro__proof-detail">Research in everyday use <Icon name="arrow-up-right" size={16} /></span>
         </a></li>
-        <li><a href="https://jskvrna.github.io/WireDiT/">
-          <span class="intro__proof-label">S23DR · CVPR 2026</span>
-          <strong>1st place</strong>
-          <span class="intro__proof-detail">3D reconstruction challenge <Icon name="arrow-up-right" size={16} /></span>
-        </a></li>
+        <li class="intro__challenge">
+          <a href="/publications/#s23dr">
+            <span class="intro__proof-label">S23DR · CVPR 2026</span>
+            <strong>1st place</strong>
+            <span class="intro__proof-detail">3D reconstruction challenge <Icon name="arrow-up-right" size={16} /></span>
+          </a>
+          <a class="intro__paper" href="https://jskvrna.github.io/WireDiT/">WireDiT · WACV 2027 <Icon name="arrow-up-right" size={14} /></a>
+        </li>
       </ul>
     </section>
   </Container>
@@ -225,6 +228,12 @@ import darkPortrait from '../../assets/img/SKV_square_centered_dark.png';
     padding: var(--space-5);
     text-decoration: none;
     color: var(--text);
+  }
+  .intro__challenge { display: flex; flex-direction: column; }
+  .intro__challenge > a:first-child { flex: 1; height: auto; padding-bottom: var(--space-2); }
+  .intro__proof .intro__paper {
+    height: auto; flex-direction: row; align-items: center; justify-content: center;
+    padding: var(--space-2); color: var(--accent); font-size: var(--text-sm);
   }
   .intro__proof a:hover { background: var(--surface-soft); }
   .intro__proof a:focus-visible { outline-offset: -3px; }
