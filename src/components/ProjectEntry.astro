@@ -36,7 +36,7 @@ const links = defaultLinkOrder.flatMap(([key]) => {
     ? [{ href, label: data.linkLabels?.[key] ?? fallbackLabels[key] }]
     : [];
 });
-const primaryHref = links[0]?.href;
+const primaryHref = data.titleUrl ?? links[0]?.href;
 const meta = [data.years, data.role, data.org].filter(Boolean).join(' · ');
 const preview = videoPreviews[project.id];
 ---

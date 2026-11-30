@@ -1,5 +1,6 @@
 ---
 title: Spatial reasoning
+titleUrl: https://mirapurkrabek.github.io/human-scene-graph/
 tagline: Connecting 3D reconstruction, spatial reasoning and human body understanding
 kind: research
 years: 'June–December 2026'

@@ -36,7 +36,7 @@ const links = linkOrder.flatMap((key) => {
     ? [{ href, label: data.linkLabels?.[key] ?? fallbackLabels[key] }]
     : [];
 });
-const primaryHref = links[0]?.href;
+const primaryHref = data.titleUrl ?? links[0]?.href;
 
 const preview = videoPreviews[project.id];
 const metadata = data.featuredMeta ?? `${data.years} · ${data.role}`;
