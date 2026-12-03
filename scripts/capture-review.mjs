@@ -54,7 +54,7 @@ try {
             const body = item.nextElementSibling.getBoundingClientRect();
             return { width: box.width, height: box.height, bottom: box.bottom, bodyTop: body.top };
           }));
-          assert.equal(media.length, 10, 'All publication previews are present');
+          assert.equal(media.length, 11, 'All publication previews are present');
           assert.ok(media.every(box => box.width > 100 && box.height > 80), 'Visible publication media');
           if (width <= 600) assert.ok(media.every(box => box.bodyTop >= box.bottom), 'Media above text on narrow screens');
           assert.equal(await page.locator('#s23dr a[href="https://arxiv.org/abs/2606.06695"]').count(), 1);

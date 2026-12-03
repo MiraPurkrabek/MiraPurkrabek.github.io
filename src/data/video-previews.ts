@@ -4,6 +4,8 @@
 // live in src/assets/img/ and are intentionally not read through astro:assets — animated GIFs are
 // flattened to a single static frame by the image pipeline, so the video files here were
 // pre-rendered once (ffmpeg, webm/vp9 + mp4/h264, muted/looping) and committed under public/.
+import wireditPoster from '../assets/img/wiredit-poster.webp';
+
 export interface VideoPreview {
   webm?: string;
   mp4: string;
@@ -17,6 +19,12 @@ export interface VideoPreview {
 }
 
 export const videoPreviews: Record<string, VideoPreview> = {
+  wiredit: {
+    mp4: '/assets/videos/project-previews/wiredit.mp4',
+    poster: wireditPoster.src,
+    width: 960,
+    height: 540,
+  },
   s23dr: {
     mp4: '/assets/videos/project-previews/s23dr.mp4',
     poster: '/assets/img/project-previews/s23dr.webp',
