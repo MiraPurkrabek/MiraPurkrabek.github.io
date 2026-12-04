@@ -103,7 +103,12 @@ const primaryHref = data.titleUrl ?? links[0]?.href;
       )
     }
 
-    <p class="pub-item__summary">{data.summary}</p>
+    <p class="pub-item__summary">
+      {data.summary}
+      {data.challengeResult && (
+        <>{' '}<a href={data.challengeResult.url}>{data.challengeResult.label}</a>.</>
+      )}
+    </p>
 
     <div class="pub-item__links">
       {
