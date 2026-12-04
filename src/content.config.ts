@@ -99,6 +99,7 @@ const publications = defineCollection({
       awards: z.array(z.string()),
       selected: z.boolean(),
       summary: z.string(),
+      challengeResult: z.object({ label: z.string(), url: z.url() }).optional(),
       abstract: z.string(),
       notes: z.array(z.string()).optional(),
       links: z
