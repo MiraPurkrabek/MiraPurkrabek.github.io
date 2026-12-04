@@ -16,6 +16,9 @@ Group, advisor: prof. Jiří Matas), currently a research intern at Qualcomm XR 
   in crowded scenes.
 - 1st place and $5,000, S23DR structured-3D-reconstruction challenge, CVPR 2026 (with Jan
   Skvrna).
+- Co-authored WireDiT (WACV 2027), a diffusion transformer that reconstructs 3D roof
+  wireframes at real-world scale from street-level observations. It ranked first for roof
+  structure and corner detection on the held-out HoHo test set.
 - Built FACIS, a forensic image/video analysis system commissioned by the Ministry of the
   Interior for the Czech Police's Criminal Police Service — now in active use.
 - Two years as a software developer at Porsche Engineering (2020–2022): control-unit software

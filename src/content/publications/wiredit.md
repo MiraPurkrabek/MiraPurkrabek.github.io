@@ -11,13 +11,14 @@ type: conference
 role: co-author
 awards: []
 selected: false
-summary: WireDiT reconstructs a roof’s corners and edges from street-level photographs.
+summary: WireDiT reconstructs 3D roof corners and edges at real-world scale from street-level observations.
 abstract: >-
-  WireDiT predicts a 3D roof wireframe from a sparse point cloud, depth estimates and semantic labels.
-  A first pass estimates the overall structure. A second pass samples more points near the predicted roof to refine its geometry.
+  Given a sparse 3D point cloud, scale-fitted depth maps, camera poses and semantic labels, WireDiT uses a diffusion transformer to denoise a fixed set of vertex slots and predict which corners connect.
+  A first pass estimates the overall roof structure. A second pass uses a denser sample near the predicted roof to refine the same vertices and update their connections.
+  On the held-out HoHo test set, WireDiT ranked first for roof structure and corner detection.
 thumbnail:
-  src: ../../assets/img/s23dr-poster.jpg
-  alt: Coarse and refined 3D wireframe estimates for a building.
+  src: ../../assets/img/wiredit-poster.webp
+  alt: WireDiT roof wireframes overlaid on observed 3D point clouds.
 links:
   project: https://jskvrna.github.io/WireDiT/
   paper: https://jskvrna.github.io/WireDiT/assets/WireDiT.pdf
